@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Simple base styles to ensure full-height layout */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
